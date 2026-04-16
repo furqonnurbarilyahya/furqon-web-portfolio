@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Furqon Nurbaril Yahya | Portfolio</title>
+    <meta name="description" content="Portfolio Furqon Nurbaril Yahya - Software Developer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                green: "#0f5c3c",
+                light: "#79f2a2",
+                dark: "#0b3d2a",
+              },
+              text: "#111827",
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+            },
+            boxShadow: {
+              soft: "0 10px 30px rgba(11, 61, 42, 0.08)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-white text-text antialiased">
+    <div class="bg-blob bg-blob-top" aria-hidden="true"></div>
+    <div class="bg-blob bg-blob-left" aria-hidden="true"></div>
+    <div class="bg-blob bg-blob-right" aria-hidden="true"></div>
+    <div class="sparkle-layer" aria-hidden="true">
+      <span class="sparkle s1"></span>
+      <span class="sparkle s2"></span>
+      <span class="sparkle s3"></span>
+      <span class="sparkle s4"></span>
+      <span class="sparkle s5"></span>
+      <span class="sparkle s6"></span>
+      <span class="sparkle s7"></span>
+      <span class="sparkle s8"></span>
+    </div>
+    <div class="floating-tech" aria-hidden="true">
+      <img class="tech-float t1" src="https://cdn.simpleicons.org/androidstudio/14532d" alt="" />
+      <img class="tech-float t2" src="https://cdn.simpleicons.org/kotlin/14532d" alt="" />
+      <img class="tech-float t3" src="https://cdn.simpleicons.org/jetpackcompose/14532d" alt="" />
+      <img class="tech-float t4" src="https://cdn.simpleicons.org/flutter/14532d" alt="" />
+      <img class="tech-float t5" src="https://cdn.simpleicons.org/laravel/14532d" alt="" />
+      <img class="tech-float t6" src="https://cdn.simpleicons.org/python/14532d" alt="" />
+      <img class="tech-float t7" src="https://cdn.simpleicons.org/tailwindcss/14532d" alt="" />
+    </div>
+    <header class="fixed inset-x-0 top-0 z-50 border-b border-emerald-900/10 bg-white/75 backdrop-blur-xl">
+      <nav class="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-3 sm:px-6 md:justify-center lg:px-8">
+        <p class="text-sm font-bold tracking-tight text-brand-dark md:hidden">Furqon NY</p>
+        <ul id="navLinks" class="hidden items-center justify-center gap-6 text-sm font-semibold text-text md:flex md:mx-auto">
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#credentials">Credentials</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <button
+          id="menuButton"
+          class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-brand-dark/20 bg-brand-light/70 text-brand-dark transition-all duration-300 hover:bg-brand-dark hover:text-white md:hidden"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="mobileNavOverlay"
+        >
+          <svg class="hamburger-icon h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <svg class="close-icon hidden h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M6 18L18 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </nav>
+      <div id="mobileNavOverlay" class="mobile-overlay hidden md:hidden">
+        <ul id="mobileNav" class="space-y-3 text-center text-lg font-semibold">
+          <li><a class="mobile-nav-link block rounded-2xl border border-brand-dark/20 bg-brand-light/70 px-6 py-3 hover:bg-brand-dark hover:text-white" href="#skills">Skills</a></li>
+          <li><a class="mobile-nav-link block rounded-2xl border border-brand-dark/20 bg-brand-light/70 px-6 py-3 hover:bg-brand-dark hover:text-white" href="#experience">Experience</a></li>
+          <li><a class="mobile-nav-link block rounded-2xl border border-brand-dark/20 bg-brand-light/70 px-6 py-3 hover:bg-brand-dark hover:text-white" href="#projects">Projects</a></li>
+          <li><a class="mobile-nav-link block rounded-2xl border border-brand-dark/20 bg-brand-light/70 px-6 py-3 hover:bg-brand-dark hover:text-white" href="#credentials">Credentials</a></li>
+          <li><a class="mobile-nav-link block rounded-2xl border border-brand-dark/20 bg-brand-light/70 px-6 py-3 hover:bg-brand-dark hover:text-white" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main id="home" class="mx-auto max-w-6xl px-4 pb-20 pt-28 sm:px-6 lg:px-8">
+      <section class="grid gap-6 lg:grid-cols-5">
+        <article class="bento-card lift-card group relative overflow-hidden lg:col-span-3">
+          <p class="inline-flex rounded-full bg-brand-light/70 px-3 py-1 text-xs font-semibold text-brand-dark">Software Developer (Mobile App & Web Development)</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="status-pill">Open to Internship</span>
+            <span class="status-pill">Open to Full-time</span>
+            <span class="status-pill">Open to Remote/On-site</span>
+          </div>
+          <h1 class="mt-5 text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">Furqon Nurbaril Yahya</h1>
+          <p class="mt-5 max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
+            Lulusan S1 Informatika dengan spesialisasi dalam pengembangan aplikasi mobile dan web. Memiliki pengalaman dalam merancang aplikasi mobile menggunakan Kotlin, Jetpack Compose dan Flutter, serta tersertifikasi sebagai Junior Web
+            Developer. Menguasai standar industri seperti integrasi REST API dan version control (Git). Didukung oleh pemahaman dalam Data Science dan Machine Learning (Python, Scikit-learn), khususnya dalam analisis data dan pemodelan
+            prediktif. Berorientasi pada inovasi dan pengembangan solusi digital yang efektif, efisien, serta berdampak nyata.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a
+              href="https://drive.google.com/file/d/1xZ973dlqtZ3IKLJEnS6IwvLntgVxiCB5/view?usp=sharing"
+              target="_blank"
+              class="social-link inline-flex items-center gap-2 rounded-2xl border border-brand-dark/20 bg-brand-light px-5 py-3 text-sm font-semibold text-brand-dark transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-brand-dark hover:text-white"
+            >
+              <img class="social-icon-img" src="https://img.icons8.com/ios-filled/50/14532d/download.png" alt="Download CV icon" loading="lazy" />
+              Download CV
+            </a>
+            <a
+              href="https://www.linkedin.com/in/furqon-nurbaril-yahya/"
+              target="_blank"
+              rel="noreferrer"
+              class="social-link inline-flex items-center gap-2 rounded-2xl border border-brand-dark/20 bg-brand-light px-5 py-3 text-sm font-semibold text-brand-dark transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-brand-dark hover:text-white"
+            >
+              <img class="social-icon-img" src="https://img.icons8.com/ios-filled/50/14532d/linkedin.png" alt="LinkedIn icon" loading="lazy" />
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/furqonnurbarilyahya"
+              target="_blank"
+              rel="noreferrer"
+              class="social-link inline-flex items-center gap-2 rounded-2xl border border-brand-dark/20 bg-brand-light px-5 py-3 text-sm font-semibold text-brand-dark transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-brand-dark hover:text-white"
+            >
+              <img class="social-icon-img" src="https://img.icons8.com/ios-filled/50/14532d/github.png" alt="GitHub icon" loading="lazy" />
+              GitHub
+            </a>
+          </div>
+        </article>
+
+        <article class="bento-card lift-card lg:col-span-2">
+          <h2 class="text-lg font-bold">Quick Highlights</h2>
+          <ul class="mt-4 space-y-3 text-sm text-slate-700">
+            <li class="icon-list-item">
+              <i data-lucide="circle-check-big" class="list-icon"></i><span><span class="font-semibold text-brand-dark">Domain:</span> Mobile, Web, Data Science & ML</span>
+            </li>
+            <li class="icon-list-item">
+              <i data-lucide="circle-check-big" class="list-icon"></i><span><span class="font-semibold text-brand-dark">Location:</span> Indonesia</span>
+            </li>
+          </ul>
+          <div class="mt-5 grid gap-2 text-xs sm:text-sm">
+            <div class="rounded-xl border border-brand-light/60 bg-dark/70 p-3">
+              <p class="font-semibold text-brand-dark/80">Latest Role</p>
+              <p class="mt-1 font-bold text-slate-900">IT Programmer Intern (2026)</p>
+            </div>
+            <div class="rounded-xl border border-brand-light/60 bg-dark/70 p-3">
+              <p class="font-semibold text-brand-dark/80">Core Value</p>
+              <p class="mt-1 font-bold text-slate-900">Hybrid Engineer: Mobile App Development + Web Development + Data Science</p>
+            </div>
+            <div class="rounded-xl border border-brand-light/60 bg-dark/70 p-3">
+              <p class="font-semibold text-brand-dark/80">Certifications & Credentials</p>
+              <p class="mt-1 font-bold text-slate-900">Machine Learning Mentor (Asah 2025 led by Dicoding & Accenture), Bangkit Academy Alumni (Mobile Dev), Certified Junior Web Developer (BNSP)</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="skills" class="pt-20">
+        <div class="mb-6 flex items-center justify-between gap-4">
+          <h2 class="text-2xl font-bold sm:text-3xl">Skills</h2>
+          <div class="flex flex-wrap gap-2">
+            <button class="skill-filter active-filter" data-filter="all">All</button>
+            <button class="skill-filter" data-filter="mobile">Mobile Dev</button>
+            <button class="skill-filter" data-filter="web">Web Dev</button>
+            <button class="skill-filter" data-filter="ml">Data Science & ML</button>
+            <button class="skill-filter" data-filter="tools">Tools</button>
+          </div>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="bento-card lift-card skill-item" data-category="mobile">
+            <div class="skill-icon-wrap"><i data-lucide="smartphone" class="skill-icon"></i></div>
+            <h3 class="skill-title">Mobile Development</h3>
+            <p class="skill-desc">Kotlin, Jetpack Compose, Flutter, Room Database, Clean Architecture (MVVM).</p>
+          </article>
+          <article class="bento-card lift-card skill-item" data-category="web">
+            <div class="skill-icon-wrap"><i data-lucide="server-cog" class="skill-icon"></i></div>
+            <h3 class="skill-title">Web Development</h3>
+            <p class="skill-desc">Laravel (PHP), HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, REST API.</p>
+          </article>
+          <article class="bento-card lift-card skill-item" data-category="ml">
+            <div class="skill-icon-wrap"><i data-lucide="brain-circuit" class="skill-icon"></i></div>
+            <h3 class="skill-title">Data Science & ML</h3>
+            <p class="skill-desc">Python, Scikit-learn, Pandas, XGBoost, Spatial Modeling, Predictive Data Analysis.</p>
+          </article>
+          <article class="bento-card lift-card skill-item" data-category="tools">
+            <div class="skill-icon-wrap"><i data-lucide="wrench" class="skill-icon"></i></div>
+            <h3 class="skill-title">Tools & Others</h3>
+            <p class="skill-desc">Git, Selenium, Postman, Figma, VS Code, Android Studio.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="pt-20">
+        <h2 class="text-2xl font-bold sm:text-3xl">Experience Timeline</h2>
+        <div class="relative mt-8 border-l-2 border-brand-dark/20 pl-5 sm:pl-8">
+          <article class="timeline-item bento-card">
+            <span class="timeline-dot"></span>
+            <button class="timeline-toggle" type="button" aria-expanded="false">
+              <span>
+                <h3 class="timeline-title">IT Programmer (MagangHub Kemnaker Batch 3) - Rutan Kelas IIB Sumenep</h3>
+                <p class="timeline-date">Dec 2025 - Jun 2026</p>
+              </span>
+              <i data-lucide="chevron-down" class="timeline-chevron"></i>
+            </button>
+            <div class="timeline-panel hidden">
+              <p class="timeline-desc">Berpartisipasi aktif dalam program MagangHub Kemnaker Batch 3 sebagai IT Programmer dengan fokus utama pada pengembangan solusi digital di Rutan Kelas IIB Sumenep. Bertanggung jawab penuh dalam mendigitalisasi alur pelayanan publik dan mengotomatisasi manajemen data administratif guna meningkatkan transparansi serta efisiensi operasional instansi secara menyeluruh.</p>
+              <ul class="timeline-list">
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Mengembangkan dan memelihara website E-Laksi (Layanan Kunjungan dan Integrasi Elektronik) guna mempercepat alur pendaftaran, manajemen antrean, dan mempermudah akses layanan pengunjung.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Otomasi entri data pada Sistem Database Pemasyarakatan menggunakan skrip autofill (Selenium) untuk meningkatkan efisiensi kerja dan meminimalisir kesalahan input manual.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Merancang aplikasi pemantauan lalu lintas warga binaan secara real-time untuk mendigitalisasi log harian dan memperketat pengawasan keamanan area rutan.</span></li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item bento-card">
+            <span class="timeline-dot"></span>
+            <button class="timeline-toggle" type="button" aria-expanded="false">
+              <span>
+                <h3 class="timeline-title">Machine Learning Mentor - Asah 2025 led by Dicoding & Accenture</h3>
+                <p class="timeline-date">Oct 2025 - Jan 2026</p>
+              </span>
+              <i data-lucide="chevron-down" class="timeline-chevron"></i>
+            </button>
+            <div class="timeline-panel hidden">
+              <p class="timeline-desc">Berperan aktif sebagai mentor dalam program studi independen mandiri yang diinisiasi oleh Dicoding dan Accenture. Bertanggung jawab penuh dalam memfasilitasi, mendampingi, dan mengevaluasi perkembangan 46 mahasiswa penerima beasiswa agar berhasil mencapai standar kompetensi industri di bidang machine learning.</p>
+              <ul class="timeline-list">
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Memonitor dan mengevaluasi progres belajar: melakukan pemantauan kemajuan masing-masing siswa secara berkala, memberikan umpan balik teknis yang konstruktif, serta memastikan seluruh mahasiswa memenuhi target kurikulum program dengan tingkat kelulusan yang optimal.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Menjadi moderator / operator dalam Sesi Instructor-Led Training (ILT): mengelola jalannya sesi pelatihan langsung yang dipandu oleh instruktur ahli dari industri.</span></li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item bento-card">
+            <span class="timeline-dot"></span>
+            <button class="timeline-toggle" type="button" aria-expanded="false">
+              <span>
+                <h3 class="timeline-title">Asisten Peneliti - ITSK RS dr. Soepraoen</h3>
+                <p class="timeline-date">May 2025 - Sep 2025</p>
+              </span>
+              <i data-lucide="chevron-down" class="timeline-chevron"></i>
+            </button>
+            <div class="timeline-panel hidden">
+              <p class="timeline-desc">Terlibat dalam proyek penelitian yang dipimpin dosen tentang pemodelan spasial dan prediksi stunting pada kabupaten/kota di Jawa Timur, dengan fokus khusus pada penerapan algoritma machine learning berbasis regresi untuk prediksi nilai prevalensi stunting.</p>
+              <ul class="timeline-list">
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Mengolah dan membersihkan dataset stunting untuk memastikan kualitas dataset.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Menerapkan rekayasa fitur berbasis indikator spasial untuk meningkatkan akurasi prediksi model machine learning.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Mengevaluasi 13 model machine learning yang digunakan dalam pemodelan prediktif.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Menyusun laporan analisis dan visualisasi data untuk mendukung publikasi akademis serta rekomendasi kebijakan.</span></li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item bento-card">
+            <span class="timeline-dot"></span>
+            <button class="timeline-toggle" type="button" aria-expanded="false">
+              <span>
+                <h3 class="timeline-title">Data Science (CourseNet Indonesia) - Magang dan Studi Independen Bersertifikat (MSIB) Batch 6</h3>
+                <p class="timeline-date">May 2025 - Sep 2025</p>
+              </span>
+              <i data-lucide="chevron-down" class="timeline-chevron"></i>
+            </button>
+            <div class="timeline-panel hidden">
+              <p class="timeline-desc">Mengikuti program Kampus Merdeka MSIB Batch 6 di Course-Net Indonesia, sebuah institusi pelatihan IT terkemuka. Program ini memberikan pelatihan intensif berbasis praktik dalam Machine Learning dan Data Science menggunakan Python, NumPy, Pandas, Scikitlearn, serta berbagai tools visualisasi data. Materi dan kegiatan difokuskan pada penerapan nyata serta pengembangan keterampilan praktis yang siap digunakan di dunia kerja.</p>
+              <ul class="timeline-list">
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Mengumpulkan dan membersihkan himpunan data mentah untuk analisis dan pemodelan.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Membuat visualisasi data interaktif untuk mengidentifikasi tren dan wawasan berharga.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Menerapkan algoritma machine learning untuk pemodelan prediktif.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Menerapkan kemampuan berpikir kritis dan teknik pemecahan masalah untuk mentransformasikan masalah bisnis menjadi solusi berbasis data.</span></li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item bento-card">
+            <span class="timeline-dot"></span>
+            <button class="timeline-toggle" type="button" aria-expanded="false">
+              <span>
+                <h3 class="timeline-title">Mobile Dev Cohort (Bangkit Academy 2023) - Magang dan Studi Independen Bersertifikat (MSIB) Batch 5</h3>
+                <p class="timeline-date">Aug 2023 - Jan 2024</p>
+              </span>
+              <i data-lucide="chevron-down" class="timeline-chevron"></i>
+            </button>
+            <div class="timeline-panel hidden">
+              <p class="timeline-desc">Bangkit Academy adalah program kesiapan karir yang dipimpin oleh Google dan didukung oleh GoTo serta Traveloka ini dirancang untuk mempersiapkan mahasiswa menghadapi karier di industri teknologi.</p>
+              <ul class="timeline-list">
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Mengembangkan aplikasi Android interaktif dengan Kotlin dan Jetpack Compose, berfokus pada desain antarmuka modern berbasis komponen deklaratif.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Mengintegrasikan Web API menggunakan asynchronous background processing dan JSON parsing untuk mengambil serta menampilkan data real-time di aplikasi Android.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Menerapkan Clean Architecture dengan pola Model–View–ViewModel (MVVM) menggunakan Android Architecture Components, sehingga menghasilkan codebase yang bersih, mudah dipelihara, dan scalable.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Mengimplementasikan penyimpanan data lokal melalui Room Database, DataStore, dan File Storage guna memastikan pengelolaan data offline yang efisien dan andal.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Melakukan unit testing dan instrumentation testing untuk menjamin keandalan, stabilitas, serta kualitas aplikasi.</span></li>
+                <li class="icon-list-item"><i data-lucide="arrow-right" class="list-icon"></i><span>Bekerja sama dalam tim multidisiplin dengan anggota Machine Learning dan Cloud Computing untuk mengembangkan capstone project, mengintegrasikan antarmuka mobile dengan model ML dan API berbasis cloud.</span></li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item bento-card">
+            <span class="timeline-dot"></span>
+            <button class="timeline-toggle" type="button" aria-expanded="false">
+              <span>
+                <h3 class="timeline-title">Web Developer - ITSK RS dr. Soepraoen</h3>
+                <p class="timeline-date">Jan 2023 - Apr 2023</p>
+              </span>
+              <i data-lucide="chevron-down" class="timeline-chevron"></i>
+            </button>
+            <div class="timeline-panel hidden">
+              <p class="timeline-desc">Bertanggung jawab atas pembaruan konten dan pemeliharaan website program studi, termasuk mengunggah informasi akademik, pengumuman, dan artikel kegiatan siswa. Pengalaman ini memperkuat pemahaman saya tentang manajemen konten digital, dan pentingnya penyampaian informasi yang baik melalui media online.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="pt-20">
+        <h2 class="text-2xl font-bold sm:text-3xl">Projects & Portfolio</h2>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a class="bento-card lift-card project-card block" href="https://e-laksi.web.id/" target="_blank" rel="noreferrer">
+            <div class="skill-icon-wrap"><i data-lucide="database-zap" class="skill-icon"></i></div>
+            <p class="project-meta">2026 • Web</p>
+            <h3 class="project-title">E-Laksi</h3>
+            <p class="project-desc">Layanan Kunjungan dan Integrasi Elektronik yang membantu alur layanan administrasi lebih efisien di Rutan Kelas IIB Sumenep.</p>
+          </a>
+          <a class="bento-card lift-card project-card block" href="https://github.com/furqonnurbarilyahya/FixKan-App" target="_blank" rel="noreferrer">
+            <div class="skill-icon-wrap"><i data-lucide="smartphone-nfc" class="skill-icon"></i></div>
+            <p class="project-meta">2025 • Mobile</p>
+            <h3 class="project-title">FixKan</h3>
+            <p class="project-desc">Aplikasi pelaporan masalah infrastruktur dan lingkungan berbasis AI untuk respons lapangan lebih cepat.</p>
+          </a>
+          <a class="bento-card lift-card project-card block" href="https://github.com/furqonnurbarilyahya/HijaLearn" target="_blank" rel="noreferrer">
+            <div class="skill-icon-wrap"><i data-lucide="cpu" class="skill-icon"></i></div>
+            <p class="project-meta">2023 • Mobile</p>
+            <h3 class="project-title">HijaLearn</h3>
+            <p class="project-desc">Aplikasi belajar huruf hijaiyah berbasis AI dengan pendekatan interaktif dan ramah pengguna.</p>
+          </a>
+        </div>
+      </section>
+
+      <section id="credentials" class="pt-20">
+        <h2 class="text-2xl font-bold sm:text-3xl">Publications, Certifications & Achievements</h2>
+        <div class="mt-8 grid gap-4 md:grid-cols-2">
+          <article class="bento-card lift-card">
+            <h3 class="text-lg font-bold">Publikasi Jurnal</h3>
+            <p class="mt-3 text-sm text-slate-600">Evaluasi Performa XGBoost dengan Oversampling dan Hyperparameter Tuning untuk Prediksi Alzheimer (2025).</p>
+          </article>
+          <article class="bento-card lift-card">
+            <h3 class="text-lg font-bold">Sertifikasi</h3>
+            <ul class="mt-3 space-y-2 text-sm text-slate-700">
+              <li class="icon-list-item"><i data-lucide="badge-check" class="list-icon"></i><span>Machine Learning Mentor (Asah 2025 led by Dicoding & Accenture)</span></li>
+              <li class="icon-list-item"><i data-lucide="badge-check" class="list-icon"></i><span>Data Science (CourseNet Indonesia)</span></li>
+              <li class="icon-list-item"><i data-lucide="badge-check" class="list-icon"></i><span>Mobile Development Cohort (Bangkit Academy)</span></li>
+              <li class="icon-list-item"><i data-lucide="badge-check" class="list-icon"></i><span>Junior Web Developer (BNSP)</span></li>
+            </ul>
+          </article>
+          <article class="bento-card lift-card md:col-span-2">
+            <h3 class="text-lg font-bold">Pencapaian Akademik</h3>
+            <ul class="mt-3 space-y-2 text-sm text-slate-700">
+              <li class="icon-list-item"><i data-lucide="award" class="list-icon"></i><span>IPK 3.96/4.00</span></li>
+              <li class="icon-list-item"><i data-lucide="award" class="list-icon"></i><span>Juara 1 Bootcamp Web Development Unira 2022</span></li>
+              <li class="icon-list-item"><i data-lucide="award" class="list-icon"></i><span>Top 10 Karya Cipta Teknologi Nasional Poltekad 2022</span></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="border-t border-brand-dark/10 bg-slate-50/60 py-8">
+      <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-4 px-4 sm:px-6 md:flex-row md:items-center lg:px-8">
+        <p class="text-sm text-slate-600">© <span id="yearNow"></span> Furqon Nurbaril Yahya Web Portfolio</p>
+        <div class="flex gap-4 text-sm font-medium">
+          <a class="hover:text-brand-green" href="https://www.linkedin.com/in/furqon-nurbaril-yahya/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="hover:text-brand-green" href="https://github.com/furqonnurbarilyahya" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="hover:text-brand-green" href="mailto:furqonyahya1@gmail.com">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
